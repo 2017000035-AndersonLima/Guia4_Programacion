@@ -1,0 +1,10 @@
+﻿Console.WriteLine("Conversor de monedas");
+double m = 0;
+Console.WriteLine("Conversor de valor de la moneda");
+Console.WriteLine("Dime un valor en Quetzales");
+m = Convert.ToDouble(Console.ReadLine());
+Console.WriteLine("su valor en dolares estadounidense es: {0}", m/7.62);
+Console.WriteLine("su valor eneuros es: {0}", m/8.7);
+Console.WriteLine("su valor en Libras esterlinas es: {0}", m/10.24);
+Console.WriteLine("su valor en pesos mexicanos es: {0}", m/0.44);
+Console.WriteLine("su valor en yenes es: {0}", m/0.05);
